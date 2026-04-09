@@ -1,0 +1,34 @@
+
+
+[
+    {
+      "test_case": "TC1",
+      "name": "Swathi@swa.com", 
+      "password": "swathi123",
+      "exp_result":"Dashboard"
+    },
+    { 
+        "test_case": "TC2",
+        "name": "Swathi@swa.com", 
+        "password": "swathi1234",
+        "exp_result":"Invalid credentials"
+      },
+      { 
+        "test_case": "TC3",
+        "name": "Swathi@swa1", 
+        "password": "swathi123",
+        "exp_result":"Invalid credentials"
+      },
+      { 
+        "test_case": "TC4",
+        "name": "Swathi@swa.com", 
+        "password": "",
+        "exp_result":"Required"
+      },
+      { 
+        "test_case": "TC5",
+        "name": "", 
+        "password": "swathi1234",
+        "exp_result":"Required"
+      }
+  ]

@@ -1,0 +1,53 @@
+[
+    {
+        "role": "Credential Scenario",
+        "uname":"Swathi@sw.com",
+        "Password":"swghhk892",
+        "Exp_Result":"The credentials provided are incorrect"
+    },
+    {
+        "role": "Credential Scenario",
+        "uname":"Swathif@swae.com",
+        "Password":"swathi123",
+        "Exp_Result":"No customer account found"
+    },
+    {
+         "role": "Credential Scenario",
+        "uname":"Swathiok@swar.com",
+        "Password":"Swathi234",
+        "Exp_Result":"No customer account found" 
+    },
+    {
+        "role": "Credential Scenario",
+        "uname":"" ,
+        "Password":"",
+        "Exp_Result":"No customer account found"
+    },
+    {
+        "role": "Credential Scenario",
+        "uname":"Swathi@sw.com",
+        "Password":"",
+        "Exp_Result":"The credentials provided are incorrect"
+    }, 
+    {
+        "role": "Credential Scenario",
+        "uname":"",
+        "Password":"swathi123",
+        "Exp_Result":"No customer account found"
+    },
+    {
+        "role": "Username Scenario",
+        "uname":"swa",
+        "Password":"",
+        "Exp_Result":"Please enter a valid email address."
+    },
+    {
+        "role": "Login Successful Scenario",
+        "uname":"Swathi@sw.com",
+        "Password":"Swathi123",
+        "Exp_Result":"Register"
+    }
+    
+
+]
+
